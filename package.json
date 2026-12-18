@@ -1,0 +1,52 @@
+{
+  "name": "playbook-waza",
+  "version": "0.2.0",
+  "description": "Éditeur web local de playbooks Waza et évaluations Copilot SDK",
+  "type": "module",
+  "bin": {
+    "playbook": "bin/playbook.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "examples",
+    "THIRD-PARTY-NOTICES.txt"
+  ],
+  "os": [
+    "linux"
+  ],
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && tsc -p tsconfig.server.json && vite build",
+    "start": "node bin/playbook.js serve",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "prepack": "npm run build",
+    "test:mock": "node --import tsx tests/mock.ts",
+    "test:web": "npm run build && node --import tsx tests/browser.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "5.3.2",
+    "@microsoft/copilot-sdk": "2.0.15",
+    "express": "5.3.0",
+    "fflate": "0.8.4",
+    "lucide-react": "1.94.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "yaml": "2.9.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.6",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.1",
+    "playwright-core": "1.66.1",
+    "prettier": "3.10.3",
+    "tsx": "4.23.16",
+    "typescript": "7.1.2",
+    "vite": "8.4.4"
+  }
+}
