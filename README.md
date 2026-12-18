@@ -2,6 +2,10 @@
 
 Éditeur web local en français pour préparer, exécuter et comparer des évaluations [Waza](https://github.com/microsoft/waza/tree/v0.42.6) avec des sessions du [SDK Copilot](https://github.com/microsoft/copilot-sdk).
 
+![Huit scénarios de support client dans Playbook, dont deux en échec](docs/captures/scenarios.png)
+
+[Voir les huit captures d’écran](docs/captures/README.md) · Les demandes de support, les réponses et les résultats sont fictifs.
+
 ## Démarrer sous Linux
 
 Prérequis pour la compilation et l’exécution : Linux x86-64 ou ARM64, Node.js 22.18 ou plus récent, npm et `flock` (util-linux).
